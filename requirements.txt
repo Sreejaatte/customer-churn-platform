@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+redis
+pydantic
+python-jose
+passlib[bcrypt]
+xgboost
+scikit-learn
+pandas
+numpy
+prometheus-fastapi-instrumentator
+pytest
+httpx
+joblib
