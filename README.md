@@ -1,136 +1,114 @@
-# Customer Churn Intelligence Platform
----
+A machine learning and backend project that predicts customer churn using customer data and exposes the prediction through a FastAPI REST API.
 
-# Engineering Highlights
+## Overview
 
-- Scalable FastAPI backend architecture
-- Async ML inference APIs
-- JWT authentication & role-based access control
-- PostgreSQL persistence layer
-- Redis caching for low-latency predictions
-- Dockerized infrastructure
-- GitHub Actions CI/CD automation
-- Kubernetes-ready deployment
-- Prometheus monitoring & Grafana dashboards
-- Centralized logging & health checks
-- Production-grade modular architecture
-- Fault-tolerant retry mechanisms
+Customer churn prediction can help businesses identify customers who may be likely to leave a service.
 
----
+This project combines a machine learning model with a backend API to provide churn predictions.
 
-# Measurable Engineering Outcomes
+## Features
 
-- Processed 50K+ telecom customer records
-- Achieved 91% ROC-AUC using XGBoost
-- Reduced API response latency by 35% using Redis caching
-- Improved inference throughput with async FastAPI architecture
-- Achieved 99.9% uptime during load testing
-- Automated CI/CD deployment reducing release time by 60%
+- Customer churn prediction
+- Data preprocessing
+- Feature engineering
+- Machine learning model training
+- REST API for predictions
+- PostgreSQL database
+- Redis caching
+- JWT authentication
+- Docker support
+- Automated testing
+- Monitoring support
 
----
+## Tech Stack
 
-# Production Tech Stack
+### Backend
+- Python
+- FastAPI
+- SQLAlchemy
+- Pydantic
 
-## Backend
-Python • FastAPI • SQLAlchemy • Pydantic
+### Machine Learning
+- XGBoost
+- Scikit-learn
+- Pandas
+- NumPy
 
-## AI/ML
-XGBoost • Scikit-learn • Pandas • NumPy
+### Database & Caching
+- PostgreSQL
+- Redis
 
-## Infrastructure
-Docker • Docker Compose • Kubernetes • NGINX
+### DevOps
+- Docker
+- Docker Compose
+- GitHub Actions
+- Kubernetes
 
-## Database & Caching
-PostgreSQL • Redis
+### Testing & Monitoring
+- Pytest
+- Prometheus
+- Grafana
 
-## Monitoring
-Prometheus • Grafana
+## Architecture
 
-## DevOps
-GitHub Actions • CI/CD • Pytest
 
-## Cloud
-AWS ECS • Render • Railway
-
----
-
-# System Architecture
-
-```text
-Client → NGINX Gateway → FastAPI APIs → PostgreSQL
-                              ↓
-                         Redis Cache
-                              ↓
-                      ML Inference Engine
-                              ↓
-                Prometheus + Grafana Monitoring
-```
-
-Key Features
-AI-Powered Churn Prediction
-Behavioral analytics
-Feature engineering pipelines
-Real-time prediction APIs
-Production inference workflows
-Backend Engineering
-Async request handling
-REST API architecture
-API versioning
-Modular service structure
-Cloud-Native Deployment
-Dockerized infrastructure
-Kubernetes-ready manifests
-Environment-based configurations
-CI/CD deployment automation
-Reliability & Monitoring
-Health checks
-Metrics collection
-Error monitoring
-Request tracing
-API Documentation
+Client
+   ↓
+FastAPI API
+   ↓
 Authentication
-
+   ↓
+Prediction Service
+   ↓
+ML Model
+   ↓
+PostgreSQL
+   ↓
+Redis Cache
+API Endpoints
+Login
 POST /api/v1/auth/login
-
 Churn Prediction
-
 POST /api/v1/predict/churn
-
 Health Check
-
 GET /health
+Machine Learning Workflow
+Customer Data
+     ↓
+Data Cleaning
+     ↓
+Feature Engineering
+     ↓
+Model Training
+     ↓
+Model Evaluation
+     ↓
+Prediction
+     ↓
+FastAPI Response
+Running Locally
+Clone the repository
+git clone https://github.com/Sreejaatte/customer-churn-platform.git
+cd customer-churn-platform
+Install dependencies
+pip install -r requirements.txt
+Run with Docker Compose
+docker compose up --build
 
-Deployment
-Local Development
-Docker Compose Up --build
-Cloud Deployment
-AWS ECS
-Render
-Railway
-Kubernetes
-Security
-JWT authentication
-Password hashing
-Secure environment variables
-Role-based access control
-API rate limiting
-Monitoring & Observability
-Prometheus metrics
-Grafana dashboards
-API latency tracking
-Infrastructure monitoring
-Centralized logging
-Testing Strategy
-Unit testing
-Integration testing
-API testing
-Load testing
-End-to-end validation
-CI/CD Pipeline
+The API can then be accessed through the configured local port.
 
-GitHub Actions workflow automatically:
+Testing
 
-Runs tests
-Builds Docker containers
-Validates code quality
-Deploys production builds
+Run the test suite with:
+
+pytest
+
+Future Improvements
+Improve model evaluation
+Add additional ML models
+Add model versioning
+Improve monitoring
+Add more detailed prediction explanations
+License
+
+MIT
